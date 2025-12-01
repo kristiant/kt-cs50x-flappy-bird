@@ -1,4 +1,4 @@
-# Neural-Network Flappy Bird
+# Genetically Evolved Flappy Bird
 
 #### Video Demo: https://youtu.be/2LydfAGDUkI
 
